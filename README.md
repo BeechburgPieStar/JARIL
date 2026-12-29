@@ -13,6 +13,13 @@ Y. Wang, H. Zhao, T. Ohtsuki, H. Sari and G. Gui, "Regularized Multi-Label Learn
 | LSTM          | 0.005899648  | 0.031638    |
 | BiLSTM        | 0.012066816  | 0.061846    |
 
+### Update: Corrected Evaluation Figure for the CNN Model
+
+> **Note:** The previous figure for the **CNN** model contained a plotting error and has been replaced with the updated version.
+
+Please refer to the newly uploaded figure and the table above for the latest results.
+<img width="840" height="630" alt="untitled" src="https://github.com/user-attachments/assets/d9d4b416-6892-4cf9-8579-ce71bc52a018" />
+
 ### Requirement
 
 ```
